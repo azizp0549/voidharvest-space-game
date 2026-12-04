@@ -70,8 +70,8 @@ jobs:
 
       - name: Download submit pack
         run: |
-          curl -fsSL -o pack.zip https://github.com/azizp0549/voidharvest-space-game/releases/download/pack-v1/space-submit-pack.zip
-          echo "035187cb6436105a4b4693b3b022f8dcfb5d2b12cb65a0031d7a58ce9e901830  pack.zip" | sha256sum -c -
+          curl -fsSL -o pack.zip https://github.com/azizp0549/voidharvest-space-game/releases/download/pack-v2/space-submit-pack.zip
+          echo "83e5dfcea7b18ce4ea56cce1740a657ba7a7879559d559d911e0eb3e3424591e  pack.zip" | sha256sum -c -
           unzip -q pack.zip
           ls space-submit-pack/
 
