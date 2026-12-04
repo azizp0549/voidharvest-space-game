@@ -119,7 +119,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -z "${{ inputs.submit_run_id }}" ]; then echo "submit_run_id is required for phase=finish" ; exit 1; fi
-          gh run download "${{ inputs.submit_run_id }}" --name space-submit-state --dir space-submit-pack
+          gh run download "${{ inputs.submit_run_id }}" --repo azizp0549/voidharvest-space-game --name space-submit-state --dir space-submit-pack
           ls space-submit-pack/
 
       - name: Run finish.sh (completes login and submits)
