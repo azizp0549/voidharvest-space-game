@@ -1,0 +1,25 @@
+/* VOIDHARVEST — page chrome. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #04060f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: monospace, ui-monospace, monospace;
+  color: #dfe9ff;
+}
+#stage { text-align: center; }
+#game {
+  display: block;
+  width: 1280px;
+  height: 840px;
+  background: #04060f;
+  border: 1px solid #1c2a44;
+}
+#hint {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #7d8aa5;
+  letter-spacing: 0.04em;
+}
