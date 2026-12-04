@@ -122,6 +122,9 @@ jobs:
           gh run download "${{ inputs.submit_run_id }}" --repo azizp0549/voidharvest-space-game --name space-submit-state --dir space-submit-pack
           ls space-submit-pack/
 
+      - name: Fix wallet file permissions
+        run: chmod 600 space-submit-pack/wallet.json
+
       - name: Run finish.sh (completes login and submits)
         run: |
           cd space-submit-pack
